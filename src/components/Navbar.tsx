@@ -24,13 +24,13 @@ export const Navbar: React.FC = () => {
 
         {/* Desktop Navigation Links */}
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
-          <a href="/#projects" className="hover:text-indigo-600 transition-colors">
+          <a href={`${import.meta.env.BASE_URL}#projects`} className="hover:text-indigo-600 transition-colors">
             Projects
           </a>
-          <a href="/#skills" className="hover:text-indigo-600 transition-colors">
+          <a href={`${import.meta.env.BASE_URL}#skills`} className="hover:text-indigo-600 transition-colors">
             Skills
           </a>
-          <a href="/#contact" className="hover:text-indigo-600 transition-colors">
+          <a href={`${import.meta.env.BASE_URL}#contact`} className="hover:text-indigo-600 transition-colors">
             Contact
           </a>
         </nav>

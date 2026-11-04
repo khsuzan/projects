@@ -8,7 +8,7 @@ if (container === null) {
 	throw new Error("Root container missing in index.html");
 }
 createRoot(container).render(
-	<BrowserRouter>
+<BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
 		<App />
 	</BrowserRouter>,
 );
